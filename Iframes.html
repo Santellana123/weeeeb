@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incrustación con Iframes</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            padding: 25px; 
+            background-color: #fcfcfc;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* Estilo estructural tipo tarjeta para el contenedor del mapa */
+        .marco-multimedia {
+            border: 4px solid #2c3e50;
+            border-radius: 8px;
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+    
+    <hr style="border: 0; border-top: 1px solid #ddd; margin: 20px 0;">
+
+    <h2>Incrustación de Mapas Interactivos (&lt;iframe&gt;)</h2>
+    <p>Los mapas integrados a través de un iframe permiten al usuario interactuar de forma nativa con cartografías digitales sin salir de nuestro sitio web.</p>
+
+    <iframe 
+        class="marco-multimedia"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-0.00401%2C51.47612%2C0.00030%2C51.47812&layer=mapnik" 
+        width="100%" 
+        height="450" 
+        style="border:0;" 
+        title="Mapa interactivo incrustado mediante OpenStreetMap">
+    </iframe>
+
+    <p>
+        <strong>Análisis de atributos de adaptabilidad:</strong> Al definir la propiedad <code>width="100%"</code>, le ordenamos al navegador que expanda de forma fluida el mapa para ocupar la totalidad de la pantalla, volviéndose responsivo si el sitio es consultado desde un teléfono celular o tableta.
+    </p>
+
+</body>
+</html>

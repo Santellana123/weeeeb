@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación y Diseño Web</title>
+    <style>
+        /* El selector universal asegura que los bordes y rellenos no rompan las dimensiones de las columnas */
+        * { box-sizing: border-box; }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            background-color: #fcfcfc;
+        }
+
+        /* Encabezado del sitio */
+        header {
+            background-color: #3b2b52; /* Púrpura oscuro */
+            padding: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        /* Contenedor principal de las columnas */
+        .contenedor-columnas {
+            width: 100%;
+        }
+
+        /* Columna izquierda: Menú de navegación lateral */
+        nav {
+            float: left;
+            width: 25%; 
+            background: #f1edf7; /* Fondo lavanda muy suave */
+            padding: 25px;
+            min-height: 400px; /* Usamos min-height en lugar de height fijo para evitar desbordamientos */
+        }
+
+        /* Columna derecha: Bloque de información principal */
+        article {
+            float: left;
+            width: 75%;
+            background-color: #ffffff;
+            padding: 25px;
+            min-height: 400px;
+        }
+
+        /* TRUCO VITAL (Clearfix): Restablece el flujo del documento después de los floats */
+        .contenedor-columnas::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #231932;
+            padding: 15px;
+            text-align: center;
+            color: white;
+        }
+
+        /* Enlace de retorno flotante */
+        .enlace-retorno {
+            display: block;
+            text-align: center;
+            margin: 20px 0;
+            color: #6c5ce7;
+            font-weight: bold;
+        }
+
+        /* DISEÑO RESPONSIVO: Adaptación automática para pantallas menores a 600px (Celulares) */
+        @media (max-width: 600px) {
+            nav, article {
+                width: 100%; /* Las columnas dejan de flotar de lado y pasan a apilarse verticalmente */
+                min-height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Estructuras de Maquetación Tradicional</h2>
+</header>
+
+<section class="contenedor-columnas">
+    <nav>
+        <h3>Lecciones</h3>
+        <ul>
+            <li>Estructuras Flotantes</li>
+            <li>Limpieza de Flujos</li>
+            <li>Media Queries</li>
+        </ul>
+    </nav>
+  
+    <article>
+        <h1>Organización del Espacio Visual</h1>
+        <p>Este diseño divide la pantalla en dos columnas proporcionales (25% y 75%) mediante el uso de la propiedad CSS <code>float: left;</code>.</p>
+        <p><strong>Comportamiento Adaptativo:</strong> Si reduces el ancho de la ventana de tu navegador por debajo de los 600 píxeles, la regla <em>@media</em> entrará en acción, obligando a ambas secciones a expandirse al 100% y ordenarse de arriba hacia abajo de forma cómoda para pantallas táctiles.</p>
+    </article>
+</section>
+
+<footer>
+    <p>© 2026 Taller de Arquitectura Web y CSS</p>
+</footer>
+
+<a href="index.html" class="enlace-retorno">Volver a la Página de Inicio</a>
+
+</body>
+</html>

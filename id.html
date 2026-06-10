@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uso de IDs e Iframes</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #fcfcfc;
+            padding: 20px;
+        }
+
+        /* ID único: Diseñado exclusivamente para el encabezado principal del portal */
+        #encabezado-portal {
+            background-color: #1a252f;
+            color: #1abc9c;
+            padding: 35px;
+            text-align: center;
+            border-bottom: 4px solid #16a085;
+            border-radius: 6px;
+        }
+
+        /* Clase reutilizable: Para destacar avisos o aclaraciones de forma uniforme */
+        .caja-informativa {
+            background-color: #ebf5fb;
+            border-left: 5px solid #2980b9;
+            padding: 12px;
+            margin: 20px 0;
+        }
+
+        /* Contenedor del Iframe: Centra el contenido multimedia insertado */
+        .bloque-multimedia {
+            text-align: center;
+            margin-top: 40px;
+            padding: 15px;
+            background-color: #f4f6f7;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+    
+    <hr style="border: 0; border-top: 1px solid #ddd; margin: 15px 0;">
+
+    <h1 id="encabezado-portal">Panel de Control de Prácticas</h1>
+
+    <div class="caja-informativa">
+        <p><strong>Regla técnica:</strong> El identificador <code>#encabezado-portal</code> es estrictamente único y solo debe aplicarse a un elemento por página. Por el contrario, la clase <code>.caja-informativa</code> puede repetirse indefinidamente en cualquier otro contenedor que requiera el mismo diseño visual.</p>
+    </div>
+
+    <div class="bloque-multimedia">
+        <h2>Incrustación Multimedia mediante &lt;iframe&gt;</h2>
+        <p>La etiqueta iframe actúa como una ventana que renderiza un sitio web o un reproductor externo directamente en nuestro lienzo HTML:</p>
+        
+        <iframe 
+            width="560" 
+            height="315" 
+            src="https://www.youtube.com/embed/" 
+            title="Contenedor de Video Externo" 
+            style="border: 0;" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    
+</body>
+</html>

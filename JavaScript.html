@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducción a JavaScript</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            text-align: center; 
+            padding: 40px; 
+            background-color: #f8f9fa;
+        }
+
+        /* Caja contenedora que modificaremos dinámicamente con JS */
+        #caja-interactiva { 
+            color: #2c3e50; 
+            font-size: 18px; 
+            margin: 30px auto;
+            padding: 20px;
+            max-width: 400px;
+            border: 2px solid #bdc3c7;
+            border-radius: 6px;
+            background-color: #ffffff;
+            transition: all 0.3s ease; /* Transición suave para los cambios de estilo */
+        }
+
+        /* Diseño del botón disparador */
+        .btn-javascript {
+            padding: 12px 24px;
+            background-color: #9b59b6; /* Púrpura */
+            color: white;
+            font-weight: bold;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .btn-javascript:hover { 
+            background-color: #8e44ad; 
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+    
+    <hr style="border: 0; border-top: 1px solid #ddd; margin: 20px 0;">
+
+    <h1>Manipulación del DOM con JavaScript</h1>
+    <p>Al hacer clic en el botón inferior, una función de JavaScript interceptará el elemento del documento y reescribirá sus propiedades estructurales y visuales:</p>
+
+    <button type="button" class="btn-javascript" onclick="alternarDiseño()">
+        Intercambiar Estilo de Caja
+    </button>
+
+    <div id="caja-interactiva">
+        Estado actual: <strong>Modo Original (Luz)</strong>
+    </div>
+
+    <script>
+        // Función encargada de alterar el contenido y diseño en tiempo real
+        function alternarDiseño() {
+            // Guardamos la referencia del elemento en una variable limpia
+            var elemento = document.getElementById('caja-interactiva');
+            
+            // Reemplazamos el texto interno mediante la propiedad innerHTML
+            elemento.innerHTML = "Estado actualizado: <strong>Modo Noche Activado</strong><br><small>Modificado mediante JS</small>";
+            
+            // Reordenamos las propiedades CSS directamente desde el script
+            elemento.style.backgroundColor = "#2c3e50";
+            elemento.style.color = "#ffffff";
+            elemento.style.borderColor = "#34495e";
+        }
+    </script>
+    
+</body>
+</html>

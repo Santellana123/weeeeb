@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases e IDs</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        /* Estilo general reutilizable aplicado a todos los elementos con la clase "tarjeta-eco" */
+        .tarjeta-eco {
+            background-color: #f4f6f6;
+            color: #2c3e50;
+            border-left: 6px solid #bdc3c7;
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 4px;
+        }
+
+        /* Estilo único y específico aplicado únicamente al elemento con el ID "ecosistema-destacado" */
+        #ecosistema-destacado {
+            background-color: #e8f8f5;
+            color: #117a65;
+            border-left: 6px solid #1abc9c;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+    
+    <hr>
+
+    <h1>Exploración de Ecosistemas (Clases vs IDs)</h1>
+    <p>Las clases se usan para dar un diseño base a múltiples elementos del mismo tipo, mientras que un ID se reserva para aplicar reglas a un único elemento especial.</p>
+
+    <div class="tarjeta-eco">
+        <h2>Bosque Templado</h2>
+        <p>Caracterizado por su vegetación densa, árboles de hoja caduca y un clima con estaciones bien definidas.</p>
+    </div> 
+
+    <div class="tarjeta-eco" id="ecosistema-destacado">
+        <h2>Selva Tropical (Destacado)</h2>
+        <p>El ecosistema con mayor biodiversidad del planeta, con precipitaciones constantes durante todo el año.</p>
+    </div>
+
+    <div class="tarjeta-eco">
+        <h2>Desierto Árido</h2>
+        <p>Presenta temperaturas extremas y escasez de agua, albergando especies adaptadas a la sequía prolongada.</p>
+    </div>
+
+</body>
+</html>

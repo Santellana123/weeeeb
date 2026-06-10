@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas</title>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+    
+    <hr>
+
+    <h1>Estructura de Datos con Tablas HTML</h1>
+    <p>Las tablas organizan la información en filas y columnas de manera semántica. Usamos atributos nativos para darles estructura básica.</p>
+
+    <table border="1" cellpadding="10" cellspacing="0" style="width: 100%;">
+        
+        <colgroup>
+            <col>
+            <col>
+            <col>
+        </colgroup>
+
+        <thead>
+            <tr>
+                <th>Dispositivo</th>
+                <th>Especificación</th>
+                <th>Disponibilidad / Estado</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <tr>
+                <td rowspan="2"><b>Laptop Pro</b></td>
+                <td>Procesador de última generación</td>
+                <td>En Existencia (20 unidades)</td>
+            </tr>
+            <tr>
+                <td>Memoria RAM 16GB</td>
+                <td>Agotado temporalmente</td>
+            </tr>
+            <tr>
+                <td><b>Smartphone X</b></td>
+                <td colspan="2">Pantalla OLED - Disponible en todos los colores de temporada</td>
+            </tr>
+            <tr>
+                <td><b>Monitor 4K</b></td>
+                <td>Tasa de refresco 144Hz</td>
+                <td>Pocas unidades disponibles</td>
+            </tr>
+        </tbody>
+        
+        <tfoot>
+            <tr>
+                <td colspan="3"><b>Nota:</b> El inventario se actualiza automáticamente cada 24 horas.</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

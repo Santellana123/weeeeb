@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>División</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        /* Contenedor genérico en bloque (Ocupa todo el ancho) */
+        .contenedor-bloque {
+            background-color: #f2f4f4;
+            border-left: 5px solid #34495e;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        /* Contenedor genérico en línea (Solo ocupa su contenido) */
+        .etiqueta-en-linea {
+            background-color: #f5eef8;
+            color: #8e44ad;
+            border: 1px dashed #8e44ad;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+    
+    <hr>
+
+    <h1>El Contenedor Genérico &lt;div&gt;</h1>
+    
+    <p>La etiqueta div no aporta ningún significado semántico al texto, se utiliza puramente para agrupar bloques de contenido y estructurar diseños web.</p>
+
+    <div class="contenedor-bloque">
+        <strong>Efecto del Div:</strong> Este es un mensaje dentro de un elemento div. Al ser un elemento de bloque, genera automáticamente un salto de línea antes y después de su estructura, separándose del resto de los párrafos.
+    </div>
+
+    <p>
+        Por otra parte, si necesitas agrupar o aplicar estilos a una sección muy pequeña de texto sin alterar la estructura del bloque completo, recurres a un <span class="etiqueta-en-linea">elemento span</span>. Como puedes notar, el texto continúa fluyendo horizontalmente con total normalidad.
+    </p>
+
+</body>
+</html>

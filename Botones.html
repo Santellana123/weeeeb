@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botones Interactivos</title>
+    
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            text-align: center; 
+            padding: 40px;
+            background-color: #fcfcfc;
+            color: #333;
+        }
+        
+        /* Diseño moderno para nuestro botón interactivo */
+        .boton-accion {
+            background-color: #e74c3c; /* Color coral / rojo sutil */
+            color: white;
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Efecto visual al posicionar el cursor sobre el botón */
+        .boton-accion:hover {
+            background-color: #c0392b; /* Se oscurece ligeramente */
+        }
+
+        /* Contenedor oculto mediante CSS al cargar la página */
+        #bloque-oculto {
+            margin-top: 35px;
+            padding: 20px;
+            background-color: #f4f6f7;
+            border-radius: 8px;
+            display: none; 
+        }
+    </style>
+
+    <script>
+        // Función de JavaScript encargada de alterar dinámicamente el DOM
+        function ejecutarInteraccion() {
+            // Modificamos la propiedad display de CSS para hacer visible el contenedor
+            document.getElementById('bloque-oculto').style.display = 'block';
+            // Lanzamos una ventana emergente de confirmación en el navegador
+            alert("¡Interactividad ejecutada! El contenido se ha desplegado correctamente.");
+        }
+    </script>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+    
+    <hr style="border: 0; border-top: 1px solid #ddd; margin: 20px 0;">
+
+    <h1>El Elemento de Botón e Interactividad</h1>
+    <p>La etiqueta <code>&lt;button&gt;</code> permite a los usuarios interactuar con la página web, disparando funciones de JavaScript a través de eventos como <strong>onclick</strong>.</p>
+    
+    <button type="button" class="boton-accion" onclick="ejecutarInteraccion()">
+        Presiona para activar JavaScript
+    </button>
+
+    <div id="bloque-oculto">
+        <h3>Ventana Incrustada Revelada</h3>
+        <p>A continuación se renderiza un documento externo a través de la ventana del iframe:</p>
+        <iframe src="https://es.wikipedia.org" width="90%" height="350px" style="border: 1px solid #ccc; border-radius: 4px;"></iframe>
+    </div>
+
+</body>
+</html>

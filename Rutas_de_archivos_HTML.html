@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutas de Archivos</title>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+    
+    <hr>
+
+    <h1>Gestión de Rutas en HTML: Absolutas vs Relativas</h1>
+    <p>Para cargar recursos como imágenes, videos u hojas de estilo, debemos indicarle al navegador la dirección exacta del archivo usando el atributo <strong>src</strong>.</p>
+
+    <h2>1. Ruta Absoluta (Enlace Externo Completo)</h2>
+    <p>Apunta a un archivo alojado en un servidor web ajeno en internet. Requiere incluir todo el protocolo (<code>https://...</code>).</p>
+    
+    <img src="https://picsum.photos/id/10/300/200" alt="Paisaje de un bosque frondoso" width="300" height="200">
+    
+    <p><em>Desventaja:</em> Si el dueño de ese servidor borra la imagen o el sitio se cae, tu página se quedará sin el recurso.</p>
+
+    <hr>
+
+    <h2>2. Ruta Relativa (Estructura de Carpetas Local)</h2>
+    <p>Apunta a un archivo que se encuentra guardado dentro de tu propio proyecto informático. La ruta se construye a partir de la posición actual de este archivo HTML.</p>
+    
+    <img src="115649384_p3.jpg" alt="Representación gráfica local de la práctica" width="300" height="200">
+
+    <p>
+        <strong>Análisis del atributo Alt:</strong> Recuerda que si el nombre de tu archivo local está mal escrito o cambias la imagen de carpeta sin actualizar la ruta, el navegador mostrará el icono de "imagen rota" junto con el texto alternativo que definiste en el <code>alt="..."</code>.
+    </p>
+
+</body>
+</html>

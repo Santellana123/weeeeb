@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloque y en línea</title>
+    <style>
+        /* CSS visual para identificar el comportamiento de las etiquetas */
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        /* Los elementos en bloque tendrán un borde azul */
+        header, main, section, article, p, h1, h2, ul {
+            border: 2px solid #2980b9;
+            margin: 10px 0;
+            padding: 8px;
+            background-color: #ebf5fb;
+        }
+        /* Los elementos en línea tendrán un fondo rojo claro y texto oscuro */
+        a, span, strong, em, code {
+            background-color: #fadbd8;
+            border: 1px solid #e74c3c;
+            padding: 2px 5px;
+            color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index.html">Página de inicio</a>
+
+    <header>
+        <h1>Elementos en Bloque vs Elementos en Línea</h1>
+        <p>Observa el comportamiento visual: los bordes azules son bloques completos; los recuadros rojos son elementos en línea.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. Demostración de Bloques</h2>
+            <p>Este párrafo es un elemento en **bloque**. Aunque su texto termine aquí, la estructura azul se extiende a lo largo de toda la pantalla obligando al siguiente elemento a posicionarse abajo.</p>
+            
+            <ul>
+                <li>Las listas y sus ítems también son bloques nativos.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>2. Demostración en Línea</h2>
+            <p>
+                A diferencia de los bloques, las etiquetas en línea se acomodan de forma horizontal una tras otra. Por ejemplo, este es un <span>texto genérico span</span>, este es un texto en <strong>negrita importante</strong> y este es un texto <em>enfatizado</em>. 
+            </p>
+            <p>
+                Como puedes ver, ninguno de ellos provocó un salto de línea en el párrafo; simplemente fluyen junto con la lectura.
+            </p>
+        </section>
+    </main>
+
+</body>
+</html>
